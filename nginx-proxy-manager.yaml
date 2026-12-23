@@ -73,7 +73,7 @@ metadata:
   name: nginx-proxy-manager
   namespace: nginx-proxy-manager
 spec:
-  type: NodePort
+  type: LoadBalancer
   selector:
     app: nginx-proxy-manager
   ports:
