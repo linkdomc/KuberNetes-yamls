@@ -46,7 +46,8 @@ spec:
     spec:
       containers:
         - name: nginx-proxy-manager
-          image: jc21/nginx-proxy-manager:2.15.1
+          image: jc21/nginx-proxy-manager:lastest
+          imagePullPolicy: Always
           env:
             - name: TZ
               value: America/New_York
